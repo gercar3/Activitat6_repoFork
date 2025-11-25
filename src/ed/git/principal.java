@@ -142,7 +142,7 @@ public class principal {
 		}
 
 		private static void AlumneFila2PC6() {
-
+                  System.out.println("Hola, soy german feliz año nuevo");
 		}
 
 		// FILA 3
